@@ -1,0 +1,16 @@
+.box{
+    height: 460px;
+    width: 500px;
+    border: 2px solid gray;
+    box-shadow: 5px 5px 5px 4px gray;
+    overflow: hidden;
+}
+
+img{
+    height: 200px;
+    width: 500px;
+}
+
+p{
+    text-align: justify;
+}
